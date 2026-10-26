@@ -99,6 +99,9 @@ Some changes need work outside the code. The PR template asks the author to tick
 - New or changed labels (translation work)
 - Number sequence, parameter, or setup change
 - Integration or endpoint change (Retail, Dataverse, data entities)
+- Post-deployment configuration needed (see below)
+
+**Post-deployment configuration:** list every setting, parameter, or task that must be done after the update is applied, for example "set the new posting profile in Ledger parameters" or "enable the batch job for the margin refresh". Put each one in the PR's release note line, so the person deploying knows what to do and can tick it off.
 
 Conventional Commits with X++ model scopes is used rather than semantic versioning, because LCS packages are versioned by build name and date, not by a product version the team controls.
 
@@ -172,6 +175,7 @@ Save as `.azuredevops/pull_request_template.md` in the repo.
 - [ ] Breaking change noted in the description (if any)
 - [ ] Data upgrade or manual step documented (if any)
 - [ ] D365 impact checked: roles, labels, number sequences, integrations (section 2.9)
+- [ ] Post-deployment configuration listed in the release note (section 2.9)
 
 ## Test steps
 <!-- How a tester can confirm the change. -->
